@@ -1,3 +1,6 @@
+* **Visiting Researcher** (Oct 2026)<br>
+  RobotiXX Lab - Lab Head: Xuesu Xiao
+  George Mason University, Arlington VA - USA
 * **Assistant Professor (RTT)** (2026 - Present)<br>
   Kore University of Enna, Italy
 * **Assistant Professor (RTDa)** (Jun 2023 - 2026)<br>

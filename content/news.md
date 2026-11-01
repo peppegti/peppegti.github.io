@@ -1,4 +1,6 @@
 <!-- 2026 -->
+* **27/09/2026**: Participation at **IROS 2026** (IEEE/RSJ International Conference on Intelligent Robots and Systems), held in **Pittsburgh, PA, USA**, from September 27 to October 1, 2026.
+
 
 * **16/07/2026**: Our paper **"CHUTNI: Compensated Holonomic Uneven Terrain Isolator"** has been accepted for presentation at **IROS 2026** (IEEE/RSJ International Conference on Intelligent Robots and Systems), to be held in **Pittsburgh, PA, USA**.
 The platform was developed through a collaboration with **George Mason University (GMU)** and **the University of Pennsylvania (UPenn)**.  
