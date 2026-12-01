@@ -1,11 +1,83 @@
 [
   {
+    "type": "conference",
+    "title": "Artificial Intelligence-Based Sensorless Force Estimation for Smart Walkers: A Robust LSTM Disturbance Observer",
+    "authors": "M. Ishaq, F. Cancelliere, G. Sutera, D. Guastella, G. Muscato",
+    "venue": "International Conference on Control, Decision and Information Technologies, 2026",
+    "image": "gallery/paper/ishaq2026artificial.png",
+    "links": {
+      "PDF": "https://doi.org/10.1109/CoDIT70676.2026.11631129"
+    }
+  },
+  {
+    "type": "conference",
+    "title": "CHUTNI: Compensated Holonomic Uneven Terrain Isolator",
+    "authors": "G. Sutera, F. Cancelliere, A. Datar, C. Hollande, K. Virmani, A. Pokhrel, D. Guastella, G. Muscato, M. Yim, X. Xiao",
+    "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems, 2026",
+    "image": "gallery/paper/sutera2026chutni.png",
+    "links": {
+      "PDF": "https://doi.org/10.1109/IROS61738.2026.11777269"
+    }
+  },
+  {
+    "type": "conference",
+    "title": "User-Centered Obstacle-Avoidance-based Shared Control Algorithm for an Active Assistive Walker",
+    "authors": "M. Ishaq, D. Guastella, G. Sutera, G. Muscato",
+    "venue": "2026 4th Cognitive Models and Artificial Intelligence Conference (AICCONF), 2026",
+    "image": "gallery/paper/ishaq2026usercentered.png",
+    "links": {
+      "PDF": "https://doi.org/10.1109/AICCONF69182.2026.11600672"
+    }
+  },
+  {
+    "type": "journal",
+    "title": "P4FPID: A Toolbox for Direct and Advanced Interactions With Fuzzy Logic Controllers With an Application to a Ball‐and‐Beam System",
+    "authors": "M.C. Boutalbi, G. Sutera, D. Guastella, G. Muscato",
+    "venue": "Computer Applications in Engineering Education, 2026",
+    "image": "gallery/paper/boutalbi2026p4fpid.png",
+    "links": {
+      "PDF": "https://doi.org/10.1002/cae.70286"
+    }
+  },
+  {
+    "type": "conference",
+    "title": "Blending User Intent and Obstacle Avoidance Through Artificial Potential Fields: An Experimental Validation on Smart Walker",
+    "authors": "M. Ishaq, D. Guastella, G. Sutera, G. Muscato",
+    "venue": "International Multi-Conference on Systems, Signals & Devices, 2026",
+    "image": "gallery/paper/ishaq2026blending.png",
+    "links": {
+      "PDF": "https://doi.org/10.1109/SSD69655.2026.11558892"
+    }
+  },
+  {
+    "type": "journal",
+    "title": "Performance Evaluation Of Reinforcement Learning Algorithms For Navigation In Unstructured Environments",
+    "authors": "F. Cancelliere, G. Sutera, D. Guastella, S. Palazzo, G. Muscato, C. Spampinato",
+    "venue": "European Conference on Modelling and Simulation, 2025",
+    "image": "gallery/paper/cancelliere2025performance.png",
+    "links": {
+      "PDF": "https://doi.org/10.7148/2025-0375"
+    }
+  },
+  {
+    "type": "journal",
+    "title": "Highlights on some Robots and Drones for Hazardous Environments",
+    "authors": "A. Borgese, L. Cantelli, D.C. Guastella, G. Sutera, G. Muscato",
+    "venue": "International Symposium on Electrical, Electronics and Information Engineering, 2021",
+    "image": "gallery/paper/borgese2021highlights.png",
+    "links": {
+      "PDF": "https://doi.org/10.1145/3459104.3459114"
+    }
+  },
+  {
     "type": "journal",
     "title": "Design and Development of a Polycentric Knee Exoskeleton",
     "authors": "C. Finocchiaro, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "Actuators, 2026",
     "image": "gallery/paper/finocchiaro2026polycentric.png",
-    "links": { "PDF": "https://www.mdpi.com/2076-0825/15/8/419" }
+    "links": {
+      "PDF": "https://www.mdpi.com/2076-0825/15/8/419"
+    }
   },
   {
     "type": "journal",
@@ -13,7 +85,9 @@
     "authors": "N. Cinardi, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "Actuators, 2026",
     "image": "gallery/paper/cinardi2026posturesense.png",
-    "links": { "PDF": "https://www.mdpi.com/2076-0825/15/2/125" }
+    "links": {
+      "PDF": "https://www.mdpi.com/2076-0825/15/2/125"
+    }
   },
   {
     "type": "journal",
@@ -21,7 +95,9 @@
     "authors": "M. Ishaq, D.C. Guastella, G. Sutera, G. Muscato",
     "venue": "Applied Sciences, 2026",
     "image": "gallery/paper/ishaq2026systematic.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ"
+    }
   },
   {
     "type": "journal",
@@ -29,7 +105,9 @@
     "authors": "G. Sutera, D.C. Guastella, F. Cancelliere, G. Muscato",
     "venue": "IEEE Transactions on Education, 2026",
     "image": "gallery/paper/sutera2026design.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ"
+    }
   },
   {
     "type": "conference",
@@ -37,7 +115,9 @@
     "authors": "G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "AIP Conference Proceedings, 2026",
     "image": "gallery/paper/sutera2026ground.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:_kc_bZDykSQC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:_kc_bZDykSQC"
+    }
   },
   {
     "type": "conference",
@@ -45,7 +125,9 @@
     "authors": "M.R. Saladdino, G. Sutera, D. Guastella, L.V. Gambuzza",
     "venue": "IEEE 23rd International Multi-Conference on Systems, Signals & Devices (SSD), 2026",
     "image": "gallery/paper/saladdino2026distributed.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:M3ejUd6NZC8C" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:M3ejUd6NZC8C"
+    }
   },
   {
     "type": "conference",
@@ -53,7 +135,9 @@
     "authors": "M. Ishaq, D. Guastella, G. Sutera, G. Muscato",
     "venue": "IEEE 23rd International Multi-Conference on Systems, Signals & Devices (SSD), 2026",
     "image": "gallery/paper/ishaq2026blending.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:4TOpqqG69KYC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:4TOpqqG69KYC"
+    }
   },
   {
     "type": "conference",
@@ -61,7 +145,9 @@
     "authors": "F. Cancelliere, D. Guastella, G. Sutera, S. Palazzo, G. Muscato, C. Spampinato",
     "venue": "IEEE SSRR, 2025",
     "image": "gallery/paper/cancelliere2025reinforcement.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ"
+    }
   },
   {
     "type": "conference",
@@ -69,7 +155,9 @@
     "authors": "M. Ishaq, D.C. Guastella, G. Sutera, F. Cancelliere, G. Muscato",
     "venue": "SIELMEN, 2025",
     "image": "gallery/paper/ishaq2025quantitative.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ"
+    }
   },
   {
     "type": "conference",
@@ -77,15 +165,19 @@
     "authors": "M. Ishaq, F. Cancelliere, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "CoDIT, 2025",
     "image": "gallery/paper/ishaq2025sensorless.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
-  },  
+    "links": {
+      "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ"
+    }
+  },
   {
     "type": "journal",
     "title": "Design and Experimental Validation of a 3D-Printed Two-Finger Gripper with a V-Shaped Profile for Lightweight Waste Collection",
     "authors": "M. Habibi, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "Robotics, 2025",
     "image": "gallery/paper/gripper_habibi.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:5nxA0vEk-isC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:5nxA0vEk-isC"
+    }
   },
   {
     "type": "journal",
@@ -93,7 +185,9 @@
     "authors": "G. Sutera, D. C. Guastella, F. Cancelliere, G. Muscato",
     "venue": "Actuators, 2025",
     "image": "gallery/paper/active_walker.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:0EnyYjriUFMC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:0EnyYjriUFMC"
+    }
   },
   {
     "type": "conference",
@@ -101,7 +195,9 @@
     "authors": "M. Frau, D. C. Guastella, G. Muscato, G. Sutera",
     "venue": "Climbing and Walking Robots Conference (CLAWAR), 2024",
     "image": "gallery/gs.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:roLk4NBRz8UC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:roLk4NBRz8UC"
+    }
   },
   {
     "type": "conference",
@@ -109,7 +205,9 @@
     "authors": "D. C. Guastella, G. Sutera, G. Muscato",
     "venue": "AIP Conference Proceedings, 2024",
     "image": "gallery/aip2024.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:_FxGoFyzp5QC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:_FxGoFyzp5QC"
+    }
   },
   {
     "type": "conference",
@@ -117,7 +215,9 @@
     "authors": "D. C. Guastella, G. Sutera, G. Giudice, D. Longo, G. Muscato",
     "venue": "International Conference on Unmanned Aircraft Systems (ICUAS), 2024",
     "image": "gallery/volcano_drone.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:LkGwnXOMwfcC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:LkGwnXOMwfcC"
+    }
   },
   {
     "type": "conference",
@@ -125,7 +225,9 @@
     "authors": "S. Palazzo, D. C. Guastella, G. Vecchio, R. E. Sarpietro, G. Sutera, et al.",
     "venue": "European Robotics Forum (ERF), 2024",
     "image": "gallery/erf2024.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:hqOjcs7Dif8C" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:hqOjcs7Dif8C"
+    }
   },
   {
     "type": "conference",
@@ -133,7 +235,9 @@
     "authors": "F. Cancelliere, L. Reitano, D. C. Guastella, G. Sutera, C. Spampinato, G. Muscato",
     "venue": "European Robotics Forum (ERF), 2024",
     "image": "gallery/sandro.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:UebtZRa9Y70C" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:UebtZRa9Y70C"
+    }
   },
   {
     "type": "conference",
@@ -141,7 +245,9 @@
     "authors": "G. Sutera, D. C. Guastella, G. Muscato",
     "venue": "International Symposium on Measurements and Control in Robotics (ISMCR), 2023",
     "image": "gallery/gripper2023.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:WF5omc3nYNoC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:WF5omc3nYNoC"
+    }
   },
   {
     "type": "journal",
@@ -149,7 +255,9 @@
     "authors": "G. Cicceri, D. C. Guastella, G. Sutera, F. Cancelliere, et al.",
     "venue": "IEEE Access, 2023",
     "image": "gallery/bioblu.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:eQOLeE2rZwMC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:eQOLeE2rZwMC"
+    }
   },
   {
     "type": "journal",
@@ -157,7 +265,9 @@
     "authors": "A. Borgese, D. C. Guastella, G. Sutera, G. Muscato",
     "venue": "IEEE Robotics and Automation Letters (RA-L), 2022",
     "image": "gallery/tether.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:Y0pCki6q_DkC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:Y0pCki6q_DkC"
+    }
   },
   {
     "type": "conference",
@@ -165,7 +275,9 @@
     "authors": "A. Borgese, D. C. Guastella, G. Sutera, A. Biondo, G. Muscato",
     "venue": "Climbing and Walking Robots Conference (CLAWAR), 2022",
     "image": "gallery/walker2022.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:W7OEmFMy1HYC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:W7OEmFMy1HYC"
+    }
   },
   {
     "type": "conference",
@@ -173,7 +285,9 @@
     "authors": "S. Battiato, L. Cantelli, G. Muscato, G. Sutera, et al.",
     "venue": "MBZIRC Symposium, 2020",
     "image": "gallery/mbzirc.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:YsMSGLbcyi4C" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:YsMSGLbcyi4C"
+    }
   },
   {
     "type": "journal",
@@ -181,7 +295,9 @@
     "authors": "G. Sutera, D. C. Guastella, G. Muscato",
     "venue": "ACTA IMEKO, 2021",
     "image": "gallery/acta2021.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:IjCSPb-OGe4C" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:IjCSPb-OGe4C"
+    }
   },
   {
     "type": "conference",
@@ -189,7 +305,9 @@
     "authors": "G. Sutera, A. Borgese, D. C. Guastella, L. Cantelli, G. Muscato",
     "venue": "ISMCR, 2020",
     "image": "gallery/thermal.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:9yKSN-GCB0IC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:9yKSN-GCB0IC"
+    }
   },
   {
     "type": "conference",
@@ -197,7 +315,9 @@
     "authors": "G. Sutera, A. Borgese, D.C. Guastella, G. Muscato",
     "venue": "I-RIM, 2020",
     "image": "gallery/thermal.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:d1gkVwhDpl0C" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:d1gkVwhDpl0C"
+    }
   },
   {
     "type": "conference",
@@ -205,6 +325,8 @@
     "authors": "G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "ISMCR, 2020",
     "image": "gallery/paper/sutera2020plate.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:u-x6o8ySG0sC" }
+    "links": {
+      "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:u-x6o8ySG0sC"
+    }
   }
 ]
