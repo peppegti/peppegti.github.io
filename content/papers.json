@@ -4,207 +4,181 @@
     "title": "Design and Development of a Polycentric Knee Exoskeleton",
     "authors": "C. Finocchiaro, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "Actuators, 2026",
-    "image": "gallery/paper/finocchiaro2026polycentric.png",
-    "links": { "PDF": "https://www.mdpi.com/2076-0825/15/8/419" }
+    "links": { "DOI": "https://doi.org/10.3390/act15080419" }
   },
   {
     "type": "journal",
     "title": "PostureSense: A Low-Cost Solution for Postural Monitoring",
     "authors": "N. Cinardi, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "Actuators, 2026",
-    "image": "gallery/paper/cinardi2026posturesense.png",
-    "links": { "PDF": "https://www.mdpi.com/2076-0825/15/2/125" }
+    "links": { "DOI": "https://doi.org/10.3390/act15020125" }
   },
   {
     "type": "journal",
     "title": "A Systematic Review of Fall Detection and Prediction Technologies for Older Adults: An Analysis of Sensor Modalities and Computational Models",
     "authors": "M. Ishaq, D.C. Guastella, G. Sutera, G. Muscato",
     "venue": "Applied Sciences, 2026",
-    "image": "gallery/paper/ishaq2026systematic.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": { "DOI": "https://doi.org/10.3390/app16041929" }
   },
   {
     "type": "journal",
     "title": "Design and Implementation of a Ball and Beam Control System Using a PID Controller",
     "authors": "G. Sutera, D.C. Guastella, F. Cancelliere, G. Muscato",
     "venue": "IEEE Transactions on Education, 2026",
-    "image": "gallery/paper/sutera2026design.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": { "IEEE": "https://ieeexplore.ieee.org/document/11361191" }
   },
   {
     "type": "conference",
     "title": "Ground Vehicle Path Planning for Garbage Collection in Beaches",
     "authors": "G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "AIP Conference Proceedings, 2026",
-    "image": "gallery/paper/sutera2026ground.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:_kc_bZDykSQC" }
+    "links": { "DOI": "https://doi.org/10.1063/5.0328830" }
   },
   {
     "type": "conference",
     "title": "Distributed Control and Emerging Behaviour in a Microrobot Team",
     "authors": "M.R. Saladdino, G. Sutera, D. Guastella, L.V. Gambuzza",
     "venue": "IEEE 23rd International Multi-Conference on Systems, Signals & Devices (SSD), 2026",
-    "image": "gallery/paper/saladdino2026distributed.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:M3ejUd6NZC8C" }
+    "links": { "DOI": "https://doi.org/10.1109/ssd69655.2026.11558913" }
   },
   {
     "type": "conference",
     "title": "Blending User Intent and Obstacle Avoidance Through Artificial Potential Fields",
     "authors": "M. Ishaq, D. Guastella, G. Sutera, G. Muscato",
     "venue": "IEEE 23rd International Multi-Conference on Systems, Signals & Devices (SSD), 2026",
-    "image": "gallery/paper/ishaq2026blending.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:4TOpqqG69KYC" }
+    "links": { "DOI": "https://doi.org/10.1109/ssd69655.2026.11558892" }
   },
   {
     "type": "conference",
     "title": "Reinforcement Learning-Based Mapless Navigation for Ground Vehicles in Dense Forests Using 3D LiDAR",
     "authors": "F. Cancelliere, D. Guastella, G. Sutera, S. Palazzo, G. Muscato, C. Spampinato",
     "venue": "IEEE SSRR, 2025",
-    "image": "gallery/paper/cancelliere2025reinforcement.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": { "DOI": "https://doi.org/10.1109/ssrr68451.2025.11391321" }
   },
   {
     "type": "conference",
     "title": "A Quantitative Review of Smart Walkers: Trends, Gaps, and a Proposed Evaluation Framework",
     "authors": "M. Ishaq, D.C. Guastella, G. Sutera, F. Cancelliere, G. Muscato",
     "venue": "SIELMEN, 2025",
-    "image": "gallery/paper/ishaq2025quantitative.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": { "DOI": "https://doi.org/10.1109/sielmen67352.2025.11260711" }
   },
   {
     "type": "conference",
     "title": "A Sensorless Control Strategy for an Active Assistive Walker: Design, Implementation, and Experimental Validation",
     "authors": "M. Ishaq, F. Cancelliere, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "CoDIT, 2025",
-    "image": "gallery/paper/ishaq2025sensorless.png",
-    "links": { "PDF": "https://scholar.google.it/citations?user=ZBhhWt0AAAAJ" }
+    "links": { "DOI": "https://doi.org/10.1109/codit66093.2025.11321777" }
   },  
   {
     "type": "journal",
     "title": "Design and Experimental Validation of a 3D-Printed Two-Finger Gripper with a V-Shaped Profile for Lightweight Waste Collection",
     "authors": "M. Habibi, G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "Robotics, 2025",
-    "image": "gallery/paper/gripper_habibi.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:5nxA0vEk-isC" }
+    "links": { "DOI": "https://doi.org/10.3390/robotics14070087" }
   },
   {
     "type": "journal",
     "title": "Adaptive Navigation of a Smart Walker with Shared Control",
     "authors": "G. Sutera, D. C. Guastella, F. Cancelliere, G. Muscato",
     "venue": "Actuators, 2025",
-    "image": "gallery/paper/active_walker.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:0EnyYjriUFMC" }
+    "links": { "DOI": "https://doi.org/10.3390/act14050224" }
   },
   {
     "type": "conference",
     "title": "Multi-UAV Coverage Path Planning for Agricultural Applications",
     "authors": "M. Frau, D. C. Guastella, G. Muscato, G. Sutera",
     "venue": "Climbing and Walking Robots Conference (CLAWAR), 2024",
-    "image": "gallery/gs.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:roLk4NBRz8UC" }
+    "links": { "Scholar": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:roLk4NBRz8UC" }
   },
   {
     "type": "conference",
     "title": "Optimized coverage path planning with a team of multi-rotors for environment reconstruction",
     "authors": "D. C. Guastella, G. Sutera, G. Muscato",
     "venue": "AIP Conference Proceedings, 2024",
-    "image": "gallery/aip2024.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:_FxGoFyzp5QC" }
+    "links": { "DOI": "https://doi.org/10.1063/5.0210163" }
   },
   {
     "type": "conference",
     "title": "Drone-assisted Remote Gas Sensing in Volcanic Scenarios",
     "authors": "D. C. Guastella, G. Sutera, G. Giudice, D. Longo, G. Muscato",
     "venue": "International Conference on Unmanned Aircraft Systems (ICUAS), 2024",
-    "image": "gallery/volcano_drone.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:LkGwnXOMwfcC" }
+    "links": { "DOI": "https://doi.org/10.1109/icuas60882.2024.10556895" }
   },
   {
     "type": "conference",
     "title": "Learning-Based Ground Vehicle Navigation in Outdoor Unstructured Environments",
     "authors": "S. Palazzo, D. C. Guastella, G. Vecchio, R. E. Sarpietro, G. Sutera, et al.",
     "venue": "European Robotics Forum (ERF), 2024",
-    "image": "gallery/erf2024.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:hqOjcs7Dif8C" }
+    "links": { "DOI": "https://doi.org/10.1007/978-3-031-76424-0_37" }
   },
   {
     "type": "conference",
     "title": "SandRo, a Robot for Beach Waste Cleanup",
     "authors": "F. Cancelliere, L. Reitano, D. C. Guastella, G. Sutera, C. Spampinato, G. Muscato",
     "venue": "European Robotics Forum (ERF), 2024",
-    "image": "gallery/sandro.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:UebtZRa9Y70C" }
+    "links": { "DOI": "https://doi.org/10.1007/978-3-031-76424-0_48" }
   },
   {
     "type": "conference",
     "title": "A Fast-Acting Gripper for Aerial Vehicles",
     "authors": "G. Sutera, D. C. Guastella, G. Muscato",
     "venue": "International Symposium on Measurements and Control in Robotics (ISMCR), 2023",
-    "image": "gallery/gripper2023.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:WF5omc3nYNoC" }
+    "links": { "DOI": "https://doi.org/10.1007/978-3-031-51085-4_3" }
   },
   {
     "type": "journal",
     "title": "An intelligent hierarchical cyber-physical system for beach waste management: the bioblu case study",
     "authors": "G. Cicceri, D. C. Guastella, G. Sutera, F. Cancelliere, et al.",
     "venue": "IEEE Access, 2023",
-    "image": "gallery/bioblu.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:eQOLeE2rZwMC" }
+    "links": { "DOI": "https://doi.org/10.1109/access.2023.3317689" }
   },
   {
     "type": "journal",
     "title": "Tether-based localization for cooperative ground and aerial vehicles",
     "authors": "A. Borgese, D. C. Guastella, G. Sutera, G. Muscato",
     "venue": "IEEE Robotics and Automation Letters (RA-L), 2022",
-    "image": "gallery/tether.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:Y0pCki6q_DkC" }
+    "links": { "DOI": "https://doi.org/10.1109/lra.2022.3187504" }
   },
   {
     "type": "conference",
     "title": "Adaptive navigation control of an active smart walker",
     "authors": "A. Borgese, D. C. Guastella, G. Sutera, A. Biondo, G. Muscato",
     "venue": "Climbing and Walking Robots Conference (CLAWAR), 2022",
-    "image": "gallery/walker2022.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:W7OEmFMy1HYC" }
-  },
-  {
-    "type": "conference",
-    "title": "The UNICT-TEAM vision modules for the Mohamed Bin Zayed International Robotics Challenge 2020",
-    "authors": "S. Battiato, L. Cantelli, G. Muscato, G. Sutera, et al.",
-    "venue": "MBZIRC Symposium, 2020",
-    "image": "gallery/mbzirc.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:YsMSGLbcyi4C" }
+    "links": { "DOI": "https://doi.org/10.1007/978-3-031-15226-9_54" }
   },
   {
     "type": "journal",
     "title": "A lightweight magnetic gripper for an aerial delivery vehicle: design and applications",
     "authors": "G. Sutera, D. C. Guastella, G. Muscato",
     "venue": "ACTA IMEKO, 2021",
-    "image": "gallery/acta2021.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:IjCSPb-OGe4C" }
+    "links": { "DOI": "https://doi.org/10.21014/acta_imeko.v10i3.1036" }
+  },
+  {
+    "type": "conference",
+    "title": "The UNICT-TEAM vision modules for the Mohamed Bin Zayed International Robotics Challenge 2020",
+    "authors": "S. Battiato, L. Cantelli, G. Muscato, G. Sutera, et al.",
+    "venue": "MBZIRC Symposium, 2020",
+    "links": { "DOI": "https://doi.org/10.1007/978-3-031-31407-0_53" }
   },
   {
     "type": "conference",
     "title": "A Multi-Robot System for Thermal Vision Inspection",
     "authors": "G. Sutera, A. Borgese, D. C. Guastella, L. Cantelli, G. Muscato",
     "venue": "ISMCR, 2020",
-    "image": "gallery/thermal.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:9yKSN-GCB0IC" }
+    "links": { "DOI": "https://doi.org/10.1109/ismcr51255.2020.9263748" }
   },
   {
     "type": "conference",
     "title": "A vision-based coordination control for a uav-ugv tethered system",
     "authors": "G. Sutera, A. Borgese, D.C. Guastella, G. Muscato",
     "venue": "I-RIM, 2020",
-    "image": "gallery/thermal.jpg",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:d1gkVwhDpl0C" }
+    "links": { "Scholar": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&sortby=pubdate&citation_for_view=ZBhhWt0AAAAJ:d1gkVwhDpl0C" }
   },
   {
     "type": "conference",
     "title": "A Novel Design of a Lightweight Magnetic Plate for a Delivery Drone",
     "authors": "G. Sutera, D.C. Guastella, G. Muscato",
     "venue": "ISMCR, 2020",
-    "image": "gallery/paper/sutera2020plate.png",
-    "links": { "PDF": "https://scholar.google.it/citations?view_op=view_citation&hl=it&user=ZBhhWt0AAAAJ&citation_for_view=ZBhhWt0AAAAJ:u-x6o8ySG0sC" }
+    "links": { "DOI": "https://doi.org/10.1109/ismcr51255.2020.9263730" }
   }
 ]

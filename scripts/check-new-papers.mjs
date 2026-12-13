@@ -39,10 +39,6 @@ function normalizeTitle(t) {
     .trim();
 }
 
-function slugify(s) {
-  return stripDiacritics(s.toLowerCase()).replace(/[^a-z0-9]+/g, "");
-}
-
 function formatAuthorName(fullName) {
   const parts = fullName.trim().split(/\s+/).filter(Boolean);
   if (parts.length === 1) return parts[0];
@@ -85,17 +81,12 @@ function buildCandidate(paper) {
   const authors = (paper.authors || []).map((a) => formatAuthorName(a.name)).join(", ");
   const venue = `${paper.venue}, ${paper.year}`;
 
-  const firstAuthorLast = (paper.authors?.[0]?.name || "unknown").trim().split(/\s+/).pop();
-  const firstTitleWord = title.split(/\s+/).find((w) => w.length > 3) || title.split(/\s+/)[0];
-  const image = `gallery/paper/${slugify(firstAuthorLast)}${paper.year}${slugify(firstTitleWord)}.png`;
-
   return {
     type,
     title,
     authors,
     venue,
-    image,
-    links: { PDF: `https://doi.org/${doi}` },
+    links: { DOI: `https://doi.org/${doi}` },
     _year: paper.year,
   };
 }
@@ -153,7 +144,7 @@ async function main() {
     "Nuove pubblicazioni con DOI trovate su Semantic Scholar (profilo Giuseppe Sutera) non presenti in `content/papers.json`.",
     "Sono escluse in automatico le voci senza DOI e quelle su venue minori (workshop, forum, poster).",
     "",
-    "**Controlla prima di fare il merge**: autori e venue sono estratti automaticamente e possono essere incompleti o mal formattati (es. iniziali dei coautori). Le immagini puntano a file che probabilmente non esistono ancora e mostreranno il placeholder finché non aggiungi il file reale in `gallery/paper/`.",
+    "**Controlla prima di fare il merge**: autori e venue sono estratti automaticamente e possono essere incompleti o mal formattati (es. iniziali dei coautori).",
     "",
     ...cleanCandidates.map((c) => `- **${c.title}** — ${c.venue}`),
   ];

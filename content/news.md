@@ -14,15 +14,7 @@ The work presents a comprehensive framework for the design and experimental vali
 
      **Publication:** [IEEE Xplore - IEEE Transactions on Education](https://ieeexplore.ieee.org/abstract/document/11361191)
 
+* **07/01/2026**: **Prof. Marco Pavone** (Stanford University & NVIDIA) gave an invited talk focusing on recent advances in robotics, autonomy, and AI-driven systems.  
+The talk covered research directions at the intersection of academia and industry, with a particular emphasis on autonomous systems.
+
 <!-- 2025 -->
-
-* **28/12/2025**: On **January 7**, **Prof. Marco Pavone** (Stanford University & NVIDIA) will give an invited talk focusing on recent advances in robotics, autonomy, and AI-driven systems.  
-The talk will cover research directions at the intersection of academia and industry, with a particular emphasis on autonomous systems.
-
-
-
-
-
-
-
-

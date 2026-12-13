@@ -9,12 +9,12 @@
 
 ### Thesis Supervisor
 
-* **M.Sc. Students**: FINOCCHIARO CARLA - 2026 - (Design and development of a robotic knee exoskeleton for walking assistance)
-* **M.Sc. Students**: TORRISI GAIA - 2026 - (Design and control of an assistive device for knees)
-* **M.Sc. Students**: CINARDI NICOLETTA - 2025 - (Development of human-robot interaction methodologies for assistive robotic devices)
-* **B.Sc. Students**: IURATO PIERPAOLO - 2025 - (Controllo basato sulla visione artificiale di un sistema di sfere e travi)
-* **B.Sc. Students**: LEFOSSE GIUSEPPE - 2025 - (Costruzione braccio robotico con visione per raccolta automatizzata)
-* **B.Sc. Students**: DI FRANCO GIUSEPPE EMANUELE - 2024 - (Realizzazione di un controllo per robot autonomo)
-* **B.Sc. Students**: ALI' NICOLA - 2024 - (Controllo e monitoraggio della temperatura in una serra)
-* **B.Sc. Students**: MANUELE LORENZO - 2024 - (Robot Autobilanciante)
-* **B.Sc. Students**: SCILLATO GIOVANNI MARIA - 2024 - (Pick and place with open robotic arm.)
+* **M.Sc. Students**: Carla Finocchiaro - 2026 - (Design and development of a robotic knee exoskeleton for walking assistance)
+* **M.Sc. Students**: Gaia Torrisi - 2026 - (Design and control of an assistive device for knees)
+* **M.Sc. Students**: Nicoletta Cinardi - 2025 - (Development of human-robot interaction methodologies for assistive robotic devices)
+* **B.Sc. Students**: Pierpaolo Iurato - 2025 - (Vision-based control of a ball and beam system)
+* **B.Sc. Students**: Giuseppe Lefosse - 2025 - (Construction of a vision-equipped robotic arm for automated picking)
+* **B.Sc. Students**: Giuseppe Emanuele Di Franco - 2024 - (Development of a controller for an autonomous robot)
+* **B.Sc. Students**: Nicola Alì - 2024 - (Temperature control and monitoring in a greenhouse)
+* **B.Sc. Students**: Lorenzo Manuele - 2024 - (Self-balancing robot)
+* **B.Sc. Students**: Giovanni Maria Scillato - 2024 - (Pick and place with open robotic arm)

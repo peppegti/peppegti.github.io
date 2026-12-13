@@ -14,13 +14,6 @@
     "links": {}
   },
   {
-    "title": "Invited Session Organizer: Nonlinear Networks for Control Engineering Applications",
-    "venue": "IFAC Conference on Analysis and Control of Nonlinear Dynamics and Chaos (IFAC ACNDC) - London, UK",
-    "year": "Nov 2023",
-    "image": "",
-    "links": {}
-  },
-  {
     "title": "Invited Session Organizer: Aerial vehicle for hazardous applications: from environment sensing to operate in extreme environments",
     "venue": "International Conference on Unmanned Aircraft Systems (ICUAS) - Chania, Greece",
     "year": "Jun 2024",
@@ -35,8 +28,15 @@
     "links": {}
   },
   {
+    "title": "Invited Session Organizer: Nonlinear Networks for Control Engineering Applications",
+    "venue": "IFAC Conference on Analysis and Control of Nonlinear Dynamics and Chaos (IFAC ACNDC) - London, UK",
+    "year": "Nov 2023",
+    "image": "",
+    "links": {}
+  },
+  {
     "title": "Special Session organizer: Control of Multi-Agent Systems and Robotic Applications",
-    "venue": "Nonlinear Theory and Its Applications (NOLTA20) - Catania, Italy",
+    "venue": "Nonlinear Theory and Its Applications (NOLTA 2023) - Catania, Italy",
     "year": "Sept 2023",
     "image": "",
     "links": {}
