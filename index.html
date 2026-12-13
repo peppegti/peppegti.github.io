@@ -104,6 +104,8 @@
         }
 
         nav a:hover { color: var(--accent); }
+        nav a.active { color: var(--accent); border-bottom: 2px solid var(--accent); }
+        main { min-height: 60vh; }
 
         section { max-width: 900px; margin: 40px auto; padding: 0 20px; }
         
@@ -157,8 +159,8 @@
             header { flex-direction: column; text-align: center; padding: 20px; }
             .logo-lab { display: none; }
             .item-row { align-items: flex-start; }
-            nav { overflow-x: auto; white-space: nowrap; }
-            nav a { margin: 0 5px; font-size: 0.7rem; }
+            nav { display: flex; flex-wrap: wrap; justify-content: center; }
+            nav a { margin: 2px 8px; font-size: 0.7rem; }
             section { margin: 25px auto; }
         }
     </style>
@@ -188,39 +190,51 @@
 </header>
 
 <nav>
-    <a href="#news">News</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#academia">Academia</a>
+    <a href="#home">About</a>
+    <a href="#career">Career</a>
     <a href="#publications">Publications</a>
-    <a href="#workshops">Workshops</a>
-    <a href="#competitions">Competitions</a>
     <a href="#teaching">Teaching</a>
-    <a href="#service">Service</a>
+    <a href="#activities">Activities</a>
     <a href="#contact">Contact</a>
 </nav>
 
+<main>
+<div class="tab" id="tab-home">
 <section id="news"><h2>News</h2><div id="news-content"></div></section>
 <section id="about"><h2>About</h2><div id="about-content"></div></section>
+</div>
+
+<div class="tab" id="tab-career">
 <section id="education"><h2>Education</h2><div id="education-content"></div></section>
 <section id="academia"><h2>Academia</h2><div id="academia-content"></div></section>
+</div>
 
+<div class="tab" id="tab-publications">
 <section id="publications">
     <h2>Publications</h2>
     <h3 class="sub-section">Journals</h3><div id="journal-content"></div>
     <h3 class="sub-section">Conferences</h3><div id="conference-content"></div>
 </section>
+</div>
 
+<div class="tab" id="tab-teaching">
+<section id="teaching"><h2>Teaching</h2><div id="teaching-content"></div></section>
+</div>
+
+<div class="tab" id="tab-activities">
+<section id="competitions"><h2>Competitions</h2><div id="competitions-content"></div></section>
 <section id="workshops">
     <h2>Workshops & Sessions</h2>
     <div id="workshops-content"></div>
 </section>
-
-<section id="competitions"><h2>Competitions</h2><div id="competitions-content"></div></section>
-
-<section id="teaching"><h2>Teaching</h2><div id="teaching-content"></div></section>
 <section id="service"><h2>Service</h2><div id="service-content"></div></section>
+</div>
+
+<div class="tab" id="tab-contact">
 <section id="contact"><h2>Contact</h2><div id="contact-content"></div></section>
+</div>
+
+</main>
 
 <footer>&copy; <span id="year">2026</span> Giuseppe Sutera – All rights reserved.</footer>
 
@@ -301,6 +315,21 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mostra un solo gruppo di sezioni alla volta, in base all'indirizzo (#...)
+    const tabs = document.querySelectorAll(".tab");
+    function showTab() {
+        const hash = location.hash.slice(1);
+        const current = document.getElementById("tab-" + hash)
+            || (hash && document.getElementById(hash)?.closest(".tab"))
+            || tabs[0];
+        tabs.forEach(t => t.hidden = t !== current);
+        document.querySelectorAll("nav a").forEach(a => a.classList.toggle("active", "tab-" + a.hash.slice(1) === current.id));
+        const top = document.querySelector("header").offsetHeight;
+        if (window.scrollY > top) window.scrollTo({ top, behavior: "instant" });
+    }
+    window.addEventListener("hashchange", showTab);
+    showTab();
 
     // Esecuzione
     loadMD("about-content", "content/about.md");
