@@ -1,6 +1,9 @@
 ### Kore University of Enna
 
-* **Automatic controls** - Assistant Professor, 2026 - Present
+* **Automatic controls** - Tenure-Track Assistant Professor, 2026 - Present
+* **Diagnostic Imaging, Biomedical Laboratory and Pharmacology Techniques (Integrated Course)** - Tenure-Track Assistant Professor, 2026 - Present
+* **Digital Systems Design** - Tenure-Track Assistant Professor, 2026 - Present
+* **Robotics Competition** - Tenure-Track Assistant Professor, 2026 - Present
 
 ### University of Catania
 

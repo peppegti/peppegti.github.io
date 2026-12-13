@@ -1,4 +1,4 @@
-* **Assistant Professor (RTT)** (2026 - Present)<br>
+* **Tenure-Track Assistant Professor (RTT)** (2026 - Present)<br>
   Kore University of Enna, Italy
 * **Visiting Researcher** (Oct 2026)<br>
   RobotiXX Lab - Lab Head: Xuesu Xiao
